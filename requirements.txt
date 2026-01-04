@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+httpx
+google-cloud-aiplatform
+google-cloud-secret-manager
+google-cloud-logging
+google-cloud-storage
+tenacity
+python-multipart
